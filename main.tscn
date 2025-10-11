@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://dv0jiv2an4uxn"]
+
+[ext_resource type="Script" uid="uid://cb5rnyhr3k55r" path="res://character_body_2d.gd" id="1_ig7tw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(23, 112)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+script = ExtResource("1_ig7tw")
+
+[node name="ColorRect" type="ColorRect" parent="CharacterBody2D"]
+offset_left = 31.0
+offset_top = 23.0
+offset_right = 58.0
+offset_bottom = 140.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
+position = Vector2(44.5, 81)
+shape = SubResource("RectangleShape2D_0xm2m")

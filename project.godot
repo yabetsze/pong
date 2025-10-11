@@ -11,9 +11,14 @@ config_version=5
 [application]
 
 config/name="pongGame"
+run/main_scene="uid://dv0jiv2an4uxn"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://icon.svg"
 
 [dotnet]
 
 project/assembly_name="pongGame"
+
+[rendering]
+
+environment/defaults/default_clear_color=Color(6.73831e-07, 0.379984, 0.303986, 1)
